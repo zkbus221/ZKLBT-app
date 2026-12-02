@@ -3,7 +3,7 @@ ZK's Bus Tracker in .ipa for installation as apps.
 See https://github.com/zkbus221/zkbus221.github.io
 
 # Installation
-NOTE: your device has to be jailbroken
+NOTE: your device has to be jailbroken AND with OpenSSH installed
 
 After you download the .ipa file from Releases, i would recommend these methods to install:
 
